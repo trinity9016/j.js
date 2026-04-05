@@ -1,0 +1,22 @@
+.card {
+    position: relative;
+    height: 25%;
+    width: 25%;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 12px 24px;
+}
+
+.d {
+   width: 100%;
+}
+
+.o {
+    position: absolute;
+    background-color: greenyellow;
+    color: #ffffff;
+    right: 10px;
+    top: 10px;
+}
